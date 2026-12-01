@@ -100,7 +100,7 @@
     93,
     99
   ],
-  "cursor": 40,
+  "cursor": 41,
   "log": [
     {
       "number": 37,
@@ -501,6 +501,16 @@
       "name": "accounts/115922127971976283530/locations/3874931480407978345/localPosts/8298826525994686522",
       "state": "PROCESSING",
       "searchUrl": "https://local.google.com/place?id=5231154768306624045&use=posts&lpsid=CAIQACoeChxtc3BfaDplSFFlTF9LOFloT2dQN1BDYVB0STBB"
+    },
+    {
+      "number": 63,
+      "category": "EDUCATION & TIPS",
+      "title": "What Happens at Closing When You Sell Your Austin Home to Smooth Closing?",
+      "sequence_index": 40,
+      "posted_at": "2026-12-01T04:30:23+00:00",
+      "name": "accounts/115922127971976283530/locations/3874931480407978345/localPosts/422302929682204344",
+      "state": "PROCESSING",
+      "searchUrl": "https://local.google.com/place?id=5231154768306624045&use=posts&lpsid=CAIQACoeChxtc3BfaDpldFh5eV9IeWNhbEZYc0hPVjkyd05R"
     }
   ]
 }
