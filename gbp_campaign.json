@@ -100,7 +100,7 @@
     93,
     99
   ],
-  "cursor": 41,
+  "cursor": 42,
   "log": [
     {
       "number": 37,
@@ -511,6 +511,16 @@
       "name": "accounts/115922127971976283530/locations/3874931480407978345/localPosts/422302929682204344",
       "state": "PROCESSING",
       "searchUrl": "https://local.google.com/place?id=5231154768306624045&use=posts&lpsid=CAIQACoeChxtc3BfaDpldFh5eV9IeWNhbEZYc0hPVjkyd05R"
+    },
+    {
+      "number": 46,
+      "category": "NEIGHBORHOOD SPOTLIGHT",
+      "title": "We Buy Houses in Cedar Park - Sell Fast for Cash in Williamson County",
+      "sequence_index": 41,
+      "posted_at": "2026-12-04T08:29:51+00:00",
+      "name": "accounts/115922127971976283530/locations/3874931480407978345/localPosts/9183369989280663897",
+      "state": "PROCESSING",
+      "searchUrl": "https://local.google.com/place?id=5231154768306624045&use=posts&lpsid=CAIQACoeChxtc3BfaDpTdWhaMHZtTl9ESUp3bHpUbkkycFlR"
     }
   ]
 }
