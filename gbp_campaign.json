@@ -100,7 +100,7 @@
     93,
     99
   ],
-  "cursor": 42,
+  "cursor": 43,
   "log": [
     {
       "number": 37,
@@ -521,6 +521,16 @@
       "name": "accounts/115922127971976283530/locations/3874931480407978345/localPosts/9183369989280663897",
       "state": "PROCESSING",
       "searchUrl": "https://local.google.com/place?id=5231154768306624045&use=posts&lpsid=CAIQACoeChxtc3BfaDpTdWhaMHZtTl9ESUp3bHpUbkkycFlR"
+    },
+    {
+      "number": 58,
+      "category": "SPECIFIC SCENARIOS",
+      "title": "Owe Back HOA Fees? Sell Your Austin Home Fast for Cash and Clear the Debt",
+      "sequence_index": 42,
+      "posted_at": "2026-12-08T03:23:06+00:00",
+      "name": "accounts/115922127971976283530/locations/3874931480407978345/localPosts/1855827007280362730",
+      "state": "PROCESSING",
+      "searchUrl": "https://local.google.com/place?id=5231154768306624045&use=posts&lpsid=CAIQACoeChxtc3BfaDpPbVNINHBrWkNkWUkwY1JiRzd2bjRn"
     }
   ]
 }
