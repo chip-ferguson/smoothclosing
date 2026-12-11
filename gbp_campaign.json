@@ -100,7 +100,7 @@
     93,
     99
   ],
-  "cursor": 43,
+  "cursor": 44,
   "log": [
     {
       "number": 37,
@@ -531,6 +531,16 @@
       "name": "accounts/115922127971976283530/locations/3874931480407978345/localPosts/1855827007280362730",
       "state": "PROCESSING",
       "searchUrl": "https://local.google.com/place?id=5231154768306624045&use=posts&lpsid=CAIQACoeChxtc3BfaDpPbVNINHBrWkNkWUkwY1JiRzd2bjRn"
+    },
+    {
+      "number": 64,
+      "category": "EDUCATION & TIPS",
+      "title": "Do I Need to Clean or Stage My Austin Home Before Selling to Smooth Closing?",
+      "sequence_index": 43,
+      "posted_at": "2026-12-11T06:59:31+00:00",
+      "name": "accounts/115922127971976283530/locations/3874931480407978345/localPosts/9207477922758030446",
+      "state": "PROCESSING",
+      "searchUrl": "https://local.google.com/place?id=5231154768306624045&use=posts&lpsid=CAIQACoeChxtc3BfaDphalhDU19CZjFjRDlaRFZESGpJUC1B"
     }
   ]
 }
