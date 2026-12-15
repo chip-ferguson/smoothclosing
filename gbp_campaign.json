@@ -100,7 +100,7 @@
     93,
     99
   ],
-  "cursor": 44,
+  "cursor": 45,
   "log": [
     {
       "number": 37,
@@ -541,6 +541,16 @@
       "name": "accounts/115922127971976283530/locations/3874931480407978345/localPosts/9207477922758030446",
       "state": "PROCESSING",
       "searchUrl": "https://local.google.com/place?id=5231154768306624045&use=posts&lpsid=CAIQACoeChxtc3BfaDphalhDU19CZjFjRDlaRFZESGpJUC1B"
+    },
+    {
+      "number": 30,
+      "category": "AUSTIN MARKET FOCUS",
+      "title": "Travis County, Hays County, Williamson County - We Buy Houses Throughout Central Texas",
+      "sequence_index": 44,
+      "posted_at": "2026-12-15T11:14:39+00:00",
+      "name": "accounts/115922127971976283530/locations/3874931480407978345/localPosts/6252872109706570061",
+      "state": "PROCESSING",
+      "searchUrl": "https://local.google.com/place?id=5231154768306624045&use=posts&lpsid=CAIQACoeChxtc3BfaDpfdjJqWC11bDVVQXU2enZrS3dQRGZR"
     }
   ]
 }
