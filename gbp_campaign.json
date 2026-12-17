@@ -100,7 +100,7 @@
     93,
     99
   ],
-  "cursor": 45,
+  "cursor": 46,
   "log": [
     {
       "number": 37,
@@ -551,6 +551,16 @@
       "name": "accounts/115922127971976283530/locations/3874931480407978345/localPosts/6252872109706570061",
       "state": "PROCESSING",
       "searchUrl": "https://local.google.com/place?id=5231154768306624045&use=posts&lpsid=CAIQACoeChxtc3BfaDpfdjJqWC11bDVVQXU2enZrS3dQRGZR"
+    },
+    {
+      "number": 24,
+      "category": "HOW IT WORKS",
+      "title": "Get a Cash Offer on Your Austin Home in 24 Hours - Here's How",
+      "sequence_index": 45,
+      "posted_at": "2026-12-17T18:51:23+00:00",
+      "name": "accounts/115922127971976283530/locations/3874931480407978345/localPosts/6689309221083779892",
+      "state": "PROCESSING",
+      "searchUrl": "https://local.google.com/place?id=5231154768306624045&use=posts&lpsid=CAIQACoeChxtc3BfaDphSG1fTUh4OThPcC1YSWI2OXIxSGRB"
     }
   ]
 }
